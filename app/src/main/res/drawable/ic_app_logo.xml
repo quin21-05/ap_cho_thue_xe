@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Simulating the car rental logo with blue and green -->
+    <path
+        android:pathData="M30,120 Q30,100 50,90 L150,90 Q170,100 170,120 L180,130 L180,150 L20,150 L20,130 Z"
+        android:fillColor="#0063C6"/>
+    <path
+        android:pathData="M60,150 A15,15 0 1 1 90,150 A15,15 0 1 1 60,150 Z"
+        android:fillColor="#1A1A1A"/>
+    <path
+        android:pathData="M110,150 A15,15 0 1 1 140,150 A15,15 0 1 1 110,150 Z"
+        android:fillColor="#1A1A1A"/>
+    <!-- Location Pin -->
+    <path
+        android:pathData="M100,60 A20,20 0 1 0 100,100 Q100,100 100,120 Q100,100 120,80 A20,20 0 1 0 100,60 Z"
+        android:fillColor="#5FCF86"/>
+    <path
+        android:pathData="M100,75 A5,5 0 1 1 100,85 A5,5 0 1 1 100,75 Z"
+        android:fillColor="#FFFFFF"/>
+</vector>

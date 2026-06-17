@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Màu chủ đạo lấy cảm hứng từ Logo (Blue - Green) -->
+    <color name="colorPrimary">#0063C6</color>
+    <color name="colorPrimaryDark">#004BA0</color>
+    <color name="colorAccent">#5FCF86</color> <!-- Xanh lá của Mioto/Logo -->
+    <color name="colorPrimaryLight">#E1F5FE</color>
+
+    <!-- Màu nền -->
+    <color name="backgroundColor">#FFFFFF</color>
+    <color name="surfaceColor">#F8F9FA</color>
+    <color name="borderColor">#EEEEEE</color>
+    <color name="disabledColor">#E0E0E0</color>
+
+    <!-- Màu chữ -->
+    <color name="textPrimary">#1A1A1A</color>
+    <color name="textSecondary">#4A4A4A</color>
+    <color name="textTertiary">#757575</color>
+    <color name="textHint">#BDBDBD</color>
+    <color name="textOnPrimary">#FFFFFF</color>
+
+    <!-- Màu trạng thái -->
+    <color name="success">#5FCF86</color>
+    <color name="error">#FF5252</color>
+    <color name="warning">#FFC107</color>
+    <color name="info">#0063C6</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Gradient colors for logo simulation -->
+    <color name="logo_blue">#0063C6</color>
+    <color name="logo_green">#5FCF86</color>
+</resources>
